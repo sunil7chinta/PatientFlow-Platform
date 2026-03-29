@@ -104,7 +104,7 @@ Kubernetes manifests are included for all services.
 ## 🛠️ Steps for Implementation
 
 1. Clone Repository:   
-**git clone** https://github.com/Aishwarya-K-R/PatientFlow-Platform.git   
+**git clone** https://github.com/sunil7chinta/PatientFlow-Platform.git  
 **cd PatientFlow-Platform**   
 2. Create **.env** file in the project root and provide the data required for **docker-compose.yml** file  
 3. For Kubernetes setup, provide the required data in **secrets.yml and config-map.yml** files   
